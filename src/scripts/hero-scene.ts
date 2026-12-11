@@ -74,7 +74,8 @@ function setup(canvas: HTMLCanvasElement, hero: HTMLElement, ctx: CanvasRenderin
     canvas.height = H;
     const rnd = seeded(7);
     stars = Array.from({ length: Math.round((W * H) / 190) }, () => [Math.floor(rnd() * W), Math.floor(rnd() * (H - 30)), rnd()]);
-    requestDraw();
+    // Resizing clears the canvas; repaint before exposing an empty frame.
+    draw(performance.now());
   }
 
   const px = (x: number, y: number, w: number, h: number, color: string) => {
