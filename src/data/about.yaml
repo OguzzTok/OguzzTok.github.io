@@ -3,8 +3,8 @@
 photo:
   src: ./about/photo.jpg
   alt:
-    en: Portrait photo
-    tr: Portre fotoğrafı
+    en: Portrait of Oğuz Tok
+    tr: Oğuz Tok'un portresi
 bio:
   # en: Türkçe metinden çevrildi (kullanıcı gözden geçirmeli)
   en: |-

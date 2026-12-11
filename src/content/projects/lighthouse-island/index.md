@@ -4,7 +4,7 @@ summary:
   en: A lighthouse island at night; a low poly environment model.
   tr: Gece vakti bir deniz feneri adası; low poly çevre modellemesi.
 category: models
-status: completed
+status: released
 date: 2026-09-25
 draft: false
 cover:

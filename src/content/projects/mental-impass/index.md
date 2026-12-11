@@ -7,7 +7,7 @@ category: games
 status: completed # bitti ama hiçbir yerde yayınlanmadı
 date: 2025-12-01 # sadece ay/yıl gösterilir (Aralık 2025)
 order: 1
-featured: true
+featured: false
 draft: false
 cover:
   src: ./cover.png

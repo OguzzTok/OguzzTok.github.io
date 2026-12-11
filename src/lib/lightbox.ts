@@ -60,6 +60,7 @@ export async function buildLightboxProjects(
       const images = await Promise.all(pictures.map((pic) => lightboxImage(pic.src, l(pic.alt, locale))));
       const title = localize(data.title, locale);
       const links = [
+        data.links.itch && { label: t('action.itch'), url: data.links.itch },
         data.links.sketchfab && { label: t('link.sketchfab'), url: data.links.sketchfab },
         data.links.artstation && { label: t('link.artstation'), url: data.links.artstation },
         data.links.behance && { label: t('link.behance'), url: data.links.behance },
