@@ -9,10 +9,10 @@ date: 2026-12-29
 featured: false
 draft: false
 cover:
-  src: ./cover.webp
+  src: ./cover.png
   alt:
-    tr: Latent Paralysis’in ana menüsünde yatak ve komodinin üzerindeki radyo.
-    en: The Latent Paralysis main menu with a bed and a radio on the nightstand.
+    tr: Kırmızı bir gözün önünde Latent Paralysis başlığı ve “every sign has an explanation.” yazısı.
+    en: The Latent Paralysis title and the tagline “every sign has an explanation.” over a red eye.
 gallery:
   - src: ./01.webp
     alt:
@@ -30,6 +30,10 @@ gallery:
     alt:
       tr: Thomas O’Kelly ile virüs hakkında yapılan görüşme.
       en: A conversation with Thomas O’Kelly about the virus.
+  - src: ./05.webp
+    alt:
+      tr: Latent Paralysis’in ana menüsünde yatak ve komodinin üzerindeki radyo.
+      en: The Latent Paralysis main menu with a bed and a radio on the nightstand.
 tags: [2D, Narrative Design, Point and Click, Simulation]
 links:
   itch: https://petriumstudio.itch.io/latent-paralysis

@@ -1,8 +1,8 @@
 ---
 title:
   {
-    tr: Harmonianın Laneti / Petrium Studio,
-    en: Harmonia's Curse / Petrium Studio
+    tr: Harmonianın Laneti,
+    en: Harmonia's Curse
   }
 summary:
   tr: Büyükanneden miras kalan lanetli bir kolyeden kurtulma hikâyesini anlatan
@@ -57,4 +57,5 @@ spec:
   genre: { tr: Aksiyon, en: Action }
   platforms: [ Windows ]
   team: 3
+  publisher: Petrium Studio
 ---
