@@ -6,7 +6,7 @@ title:
   }
 summary:
   tr: Büyükanneden miras kalan lanetli bir kolyeden kurtulma hikâyesini anlatan
-    izometrik bir aksiyon oyunu. Oyundaki tüm modellemeler bana ait.
+    izometrik bir aksiyon oyunu. Oyundaki tüm 3D modelleri ben hazırladım.
   en: An isometric action game about breaking the curse of a necklace inherited
     from a grandmother. I created all the 3D models in the game.
 category: games
@@ -52,7 +52,7 @@ gallery:
       }
 tags: [ 3D, Isometric, Low-poly, Stylized, AYAZJAM 2026 ]
 links:
-  itch: https://yavuzyunusoglu.itch.io/harmoniann-laneti
+  itch: https://petriumstudio.itch.io/harmonias-curse
 spec:
   genre: { tr: Aksiyon, en: Action }
   platforms: [ Windows ]

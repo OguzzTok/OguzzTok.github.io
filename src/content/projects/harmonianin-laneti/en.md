@@ -4,7 +4,7 @@ A necklace inherited from our grandmother turns out to be cursed. The story foll
 
 ## What I did
 
-I created all the 3D models in the game.
+I created every 3D model in the game, including the environments and all the characters, from the protagonist and skeletons to the snowmen and the stone golem.
 
 ## Team
 
@@ -12,4 +12,4 @@ I created all the 3D models in the game.
 - **Tolgahan Ay:** Animation
 - **Yavuz Yunusoğlu:** Development and UI design
 
-[Play on itch.io](https://yavuzyunusoglu.itch.io/harmoniann-laneti) · [AYAZJAM 2026 submission](https://itch.io/jam/ayazjam-2026/rate/5533083)
+[Play on itch.io](https://petriumstudio.itch.io/harmonias-curse) · [AYAZJAM 2026 submission](https://itch.io/jam/ayazjam-2026/rate/5533083)

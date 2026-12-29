@@ -31,5 +31,5 @@ tools: [ blender ]
 model:
   src: ./characters.glb
 links:
-  itch: https://yavuzyunusoglu.itch.io/harmoniann-laneti
+  itch: https://petriumstudio.itch.io/harmonias-curse
 ---
