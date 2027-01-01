@@ -1,26 +1,22 @@
 ---
 title: { en: Isometric Room, tr: İzometrik Oda }
 summary:
-  en: An isometric room modeled in Blender; still in progress.
-  tr: Blender'da modellediğim izometrik bir oda; geliştirme aşamasında.
+  tr: Blender’da modellediğim bu odada gün ışığıyla şöminenin sıcak ışığını bir araya getirdim. Döngü animasyonunda odanın dış cephesi de görünüyor.
+  en: I modeled this room in Blender and balanced daylight from the window with the warm glow of the fireplace. The turntable animation also reveals the exterior.
 category: models
-status: in-progress
-date: 2026-12-11 # geliştirme sürüyor: son render güncellemesi
+status: released
+date: 2026-12-11
 draft: false
 cover:
-  src: ./beta-render-06.webp
+  src: ./final.webp
   alt:
-    en: Isometric cutaway of a room with a bed, wardrobe, bookshelf, desk with a laptop, fireplace with a sword above it, a yellow banner and a rug, lit through the window
-    tr: İzometrik kesitli oda; yatak, dolap, kitaplık, üzerinde dizüstü bilgisayar olan masa, üstünde kılıç asılı şömine, sarı flama ve halı, pencereden giren ışıkla aydınlanıyor
+    tr: Taş duvarlı odada sarı bir flama, yatak ve yanan şömine. Pencereden gelen ışık masanın üzerine düşüyor.
+    en: Sunlight falls across a table in a stone-walled room with a yellow banner, a bed and a lit fireplace.
 gallery:
-  - src: ./cover.webp
+  - src: ./room.gif
     alt:
-      en: Previous render of the isometric room
-      tr: İzometrik odanın önceki render görseli
-tags: [Isometric, Interior]
+      tr: Dönen izometrik oda modelinin içini, bacasını ve tenteli dış cephesini gösteren animasyon.
+      en: A rotating view of the room showing the interior, chimney and canvas awning outside.
+tags: [Isometric, Interior, Lighting]
 tools: [blender]
-links:
-  sketchfab: ''
-  artstation: ''
-  behance: ''
 ---

@@ -8,12 +8,13 @@ import { l, useTranslations, type Locale, type Localized } from '../../lib/i18n'
 import { lightboxImage } from '../../lib/lightbox';
 
 interface Props {
-  images: { src: ImageMetadata; alt: Localized }[];
+  images: { src: ImageMetadata; alt: Localized; label?: Localized }[];
+  artwork?: boolean;
   locale: Locale;
   caption?: string;
 }
 
-const { images, locale, caption } = Astro.props;
+const { images, locale, caption, artwork = false } = Astro.props;
 const items = await Promise.all(
   images.map(async (img) => ({ img, full: await lightboxImage(img.src, l(img.alt, locale)) })),
 );
@@ -31,25 +32,31 @@ const labels = JSON.stringify({
 ---
 
 <figure class="my-12">
-  <div class:list={['grid gap-3', !single && 'grid-cols-2 md:grid-cols-3']} data-gallery data-labels={labels}>
+  <div class:list={['grid gap-3', artwork ? 'sm:grid-cols-3 gap-y-6 sm:gap-x-5' : !single && 'grid-cols-2 md:grid-cols-3']} data-gallery data-labels={labels}>
     {
       items.map(({ img, full }) => (
         <a
           href={full.src}
-          class="px-frame group block overflow-hidden bg-surface-2 hover:[--frame-color:var(--accent-text)]"
+          class:list={['group block min-w-0 hover:[--frame-color:var(--accent-text)]',
+            artwork && img.src.width > img.src.height && 'col-span-full']}
           data-gallery-item
           data-width={full.width}
           data-height={full.height}
           data-srcset={full.srcset}
         >
+          <span class="px-frame block overflow-hidden bg-surface-2">
           <Image
             src={img.src}
             alt={full.alt}
-            widths={single ? [768, 1152, 1536] : [320, 480, 720]}
-            sizes={single ? '(min-width: 1024px) 760px, 100vw' : '(min-width: 1024px) 250px, 50vw'}
-            class:list={['w-full object-cover', !single && 'aspect-video']}
+            widths={artwork ? [384, 768, 1152, 1600, 2240] : single ? [768, 1152, 1536] : [320, 480, 720]}
+            sizes={artwork
+              ? (img.src.width > img.src.height ? '(min-width: 1152px) 1104px, 100vw' : '(min-width: 1152px) 355px, (min-width: 640px) 33vw, 100vw')
+              : single ? '(min-width: 1024px) 760px, 100vw' : '(min-width: 1024px) 250px, 50vw'}
+            class:list={['w-full object-cover', !artwork && !single && 'aspect-video']}
             loading="lazy"
           />
+          </span>
+          {img.label && <span class="eyebrow mt-3 block group-hover:text-accent-text">{l(img.label, locale)}</span>}
         </a>
       ))
     }

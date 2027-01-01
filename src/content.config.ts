@@ -105,6 +105,11 @@ const projects = defineCollection({
       draft: z.boolean().default(false),
       cover: picture,
       gallery: z.array(picture).default([]),
+      artwork: z.object({
+        title: localized,
+        description: localized,
+        images: z.array(picture.extend({ label: localized })).min(1),
+      }).optional(),
       tags: z.array(z.string()).default([]),
       tools: z.array(reference('tools')).default([]),
       links: z

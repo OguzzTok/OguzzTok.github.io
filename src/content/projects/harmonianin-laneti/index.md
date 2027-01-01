@@ -12,7 +12,7 @@ summary:
 category: games
 status: released
 date: 2026-12-06
-featured: true
+featured: false
 draft: false
 cover:
   src: ./cover.webp

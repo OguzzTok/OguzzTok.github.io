@@ -6,7 +6,33 @@ summary:
 category: games
 status: released
 date: 2026-12-29
-featured: false
+featured: true
+artwork:
+  title: { tr: Afişler ve logotype, en: Posters and logotype }
+  description:
+    tr: Üç afiş oyundaki üç soruya odaklanıyor. Son yatağı kime vereceksin? Karantina kapısında kimler ayrı düşecek? Radyoda hangi sese güveneceksin? Logotype’ta ise LATENT sözcüğünün ilk T’si kırmızı bir şırıngaya dönüşüyor.
+    en: The posters ask three questions from the game. Who gets the last bed? Who will be separated at the quarantine gate? Which voice on the radio can you trust? In the logotype, the first T in LATENT takes the shape of a red syringe.
+  images:
+    - src: ./threshold.webp
+      label: { tr: Eşik, en: Threshold }
+      alt:
+        tr: Bir gözün içindeki açık kapıya doğru yürüyen tek bir kişi. Afişte “Who gets a bed?” yazıyor.
+        en: A lone figure walks toward a door inside an eye. The poster asks “Who gets a bed?”
+    - src: ./quarantine.webp
+      label: { tr: Karantina, en: Quarantine }
+      alt:
+        tr: Bir yetişkinle çocuk el ele beyaz bir haça doğru yürüyor. Üstte “No one will be left behind.” yazıyor.
+        en: An adult and a child walk hand in hand toward a white cross beneath the words “No one will be left behind.”
+    - src: ./radio.webp
+      label: { tr: Radyo, en: Radio }
+      alt:
+        tr: Kırmızı sinyal halkalarına uzanan bir radyo anteni ve “Which voice do you trust?” sorusu.
+        en: A radio antenna reaches into red signal rings beneath the question “Which voice do you trust?”
+    - src: ./logotype.webp
+      label: { tr: Latent Paralysis · Logotype, en: Latent Paralysis · Logotype }
+      alt:
+        tr: İki satırlı Latent Paralysis logosunda ilk T harfi kırmızı bir şırınga biçiminde.
+        en: The two-line Latent Paralysis wordmark with a red syringe forming the first T.
 draft: false
 cover:
   src: ./cover.png

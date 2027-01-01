@@ -82,6 +82,14 @@ const cover = { src: data.cover.src, alt: l(data.cover.alt, locale) };
       </div>
     </div>
 
+    {data.artwork && (
+      <section class="mt-10 border-t border-line pt-10" aria-labelledby="artwork-title" data-artwork>
+        <h2 class="text-3xl md:text-4xl" id="artwork-title">{l(data.artwork.title, locale)}</h2>
+        <p class="mt-4 max-w-[68ch] text-[1.0625rem] leading-relaxed">{l(data.artwork.description, locale)}</p>
+        <GalleryBlock images={data.artwork.images} locale={locale} artwork />
+      </section>
+    )}
+
     <ProjectNav prev={prev} next={next} category={category} locale={locale} />
   </article>
 </BaseLayout>

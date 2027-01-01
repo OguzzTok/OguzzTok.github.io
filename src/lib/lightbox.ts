@@ -34,6 +34,11 @@ const MAX_WIDTH = 2560;
 const STEPS = [960, 1600, MAX_WIDTH];
 
 export async function lightboxImage(src: ImageMetadata, alt: string): Promise<LightboxImage> {
+  // GIF'in tüm karelerini koru. Yalnızca şeritteki küçük resmi dönüştür.
+  if (src.format === 'gif') {
+    const thumb = await getImage({ src, width: 144, format: 'webp', quality: 70 });
+    return { src: src.src, srcset: '', width: src.width, height: src.height, thumb: thumb.src, alt };
+  }
   const width = Math.min(src.width, MAX_WIDTH);
   const height = Math.round((src.height / src.width) * width);
   const widths = [...new Set([...STEPS.filter((w) => w < width), width])];
